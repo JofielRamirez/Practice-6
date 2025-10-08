@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="mystyle.css">
+  <title>Notes App</title>
+</head>
+<body>
+  <header>
+    <h1>Practice 6: Local Storage Integration</h1>
+    <p class="author">Jofiel Oryares Ramírez Astorga</p>
+  </header>
+
+  <main>
+    <form id="noteForm">
+      <input type="text" id="noteTitle" placeholder="Note title..." required>
+      <textarea id="noteContent" placeholder="Write your note..." required></textarea>
+      <button type="submit" id="btnAdd">Add Note</button>
+    </form>
+
+    <section id="notesContainer"></section>
+  </main>
+
+  <script src="./scripts/storeManager.js"></script>
+  <script src="./scripts/notes.js"></script>
+</body>
+</html>
